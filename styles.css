@@ -172,3 +172,7 @@
 .phase-pillar-filter:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px;margin:6px 0 12px;border:1px solid #32688e;border-radius:9px;background:#0d2b48;color:#d3ebff;font-size:12px}
 .phase-pillar-filter button{background:#123c60;color:#a6e7ff;border:1px solid #4384ac;border-radius:7px;padding:8px 11px;font-size:10px;font-weight:800;cursor:pointer}
 @media(max-width:610px){.pillar-scope{font-size:10px}.pillar-bottom{grid-template-columns:1fr;gap:6px}.pillar-action{font-size:10px;min-height:36px}.pillar{min-width:0}.phase-pillar-filter:not([hidden]){font-size:11px}}
+
+/* Explicit register population and responsive, independent filters. */
+.phase-register-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 12px;color:#a9d7ec;font-size:12px}.phase-register-summary p{margin:0;font-weight:700}.phase-register-summary button{background:#123c60;color:#a6e7ff;border:1px solid #4384ac;border-radius:7px;padding:8px 11px;font-size:10px;font-weight:800}.phase-register-summary button[hidden]{display:none}
+@media(max-width:610px){.pillar-grid>.pillar:last-child:nth-child(odd){grid-column:1/-1}.phase-register-summary{font-size:11px}.nav{justify-content:flex-start;gap:2px}.nav a{flex:1;text-align:center;white-space:nowrap}}

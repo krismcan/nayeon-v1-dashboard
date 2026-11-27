@@ -10,7 +10,7 @@
   <meta property="og:title" content="Nayeon v1 | Progress & Readiness" />
   <meta property="og:description" content="A transparent, read-only development dashboard built from verified architecture and release evidence." />
   <title>Nayeon v1 — Development Dashboard</title>
-  <link rel="stylesheet" href="styles.css?v=personal-roadmap-20261127" />
+  <link rel="stylesheet" href="styles.css?v=personal-roadmap-clarity-20261127" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
@@ -21,7 +21,8 @@
         <a class="active" href="#overview">Overview</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#phases">Architecture</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#roadmap">History</a>
       </nav>
       <div class="top-actions"><span class="status-pill"><span class="status-dot"></span> READ-ONLY PUBLIC VIEW</span><button id="methodButton" class="icon-button" type="button" aria-label="Methodology and source definitions" title="Methodology">ⓘ</button></div>
     </header>
@@ -110,7 +111,7 @@
       </section>
 
       <section id="delivery" class="panel gates-section" aria-label="Proposed Personal v1 delivery roadmap">
-        <div class="section-heading"><div><p class="eyebrow tiny">PERSONAL V1 · PROPOSED OPERATING MODEL V3.0</p><h2>Product delivery roadmap</h2><p>Six delivery groups retain all 19 original phases and 12 release gates. OM v2.1 remains binding until the successor is reviewed and adopted.</p></div><span class="small-tag">PROPOSAL ONLY</span></div>
+        <div class="section-heading"><div><p class="eyebrow tiny">PERSONAL V1 · PROPOSED OPERATING MODEL V3.0</p><h2>Personal v1 delivery milestones (6)</h2><p>Six delivery milestones group the 19 architecture phases (0–18). They are distinct from the five capability pillars. All 12 release gates remain. OM v2.1 remains binding until the successor is reviewed and adopted.</p></div><span class="small-tag">PROPOSAL ONLY</span></div>
         <div class="gates-grid"><div class="gate"><div class="gate-no">M1</div><div><strong>Core Foundation · Phases 0–7</strong><span>IN PROGRESS</span><p class="muted">5 foundation phases formally closed; remaining AI service, agent runtime and policy integration pending.</p></div></div>
 <div class="gate"><div class="gate-no">M2</div><div><strong>Personal Intelligence · Phases 8–9</strong><span>HOLD</span><p class="muted">Personal BYOK redesign pending independent clearance. Memory 9.1 repair verified (100/100 focused and affected tests); integration held.</p></div></div>
 <div class="gate"><div class="gate-no">M3</div><div><strong>Perception &amp; Interaction · Phases 10–12</strong><span>IN PROGRESS</span><p class="muted">Phase 10.3 last sealed; vision, browser and voice integration remain outstanding.</p></div></div>
@@ -145,25 +146,25 @@
       </section>
 
       <section id="pillars" class="pillars-block">
-        <div class="section-heading outside"><div><p class="eyebrow tiny">THE FIVE DEVELOPMENT PILLARS</p><h2>Architecture, organised</h2><p>All 19 architecture phases are assigned once. Phase counts and capability inventories differ: choose PHASES or CAPABILITIES for each pillar.</p></div><span class="small-tag">SOURCE: MASTER BUILD PLAN</span></div>
+        <div class="section-heading outside"><div><p class="eyebrow tiny">CAPABILITY MATURITY & ARCHITECTURE MAPPING</p><h2>Capability pillars (5)</h2><p>All 19 architecture phases (0–18) are assigned once across these five pillars. The pillars organise capability evidence and maturity scoring; they are not the six delivery milestones. Choose PHASES or CAPABILITIES to filter the corresponding register.</p></div><span class="small-tag">SOURCE: MASTER BUILD PLAN</span></div>
         <div class="pillar-grid" id="pillarsGrid"></div>
       </section>
 
       <section id="phases" class="panel architecture-section">
-        <div class="section-heading"><div><p class="eyebrow tiny">MASTER ARCHITECTURE REGISTER</p><h2>Phase-by-phase progress</h2><p>A complete, searchable view of the 19 major v1 phases and their formal exit status.</p></div><span class="small-tag">STRICT STATUS · NO PARTIAL CREDIT</span></div>
+        <div class="section-heading"><div><p class="eyebrow tiny">MASTER ARCHITECTURE REGISTER</p><h2>Architecture register (19 phases: 0–18)</h2><p>Phase 0 is the first of 19 phases; Phase 18 is the nineteenth and final Personal v1 phase. Search or filter by status or pillar; the result counter shows how many phases are visible.</p></div><span class="small-tag">STRICT STATUS · NO PARTIAL CREDIT</span></div>
         <div class="phase-controls"><div class="search-wrap"><span data-icon="search"></span><input id="phaseSearch" type="search" placeholder="Search the architecture roadmap..." aria-label="Search phases" autocomplete="off" /></div><div class="select-wrap"><label for="phaseFilter">Status</label><select id="phaseFilter"><option value="all">All statuses</option><option value="COMPLETE">Complete</option><option value="IN PROGRESS">In progress</option><option value="NOT STARTED">Not started</option></select></div></div>
-        <div class="phase-pillar-filter" id="phasePillarFilter" aria-live="polite" hidden></div><div class="phase-list" id="phaseList"></div><div id="phaseEmpty" class="no-results" hidden>No matching phases. Try a different search or status.</div>
+        <div class="phase-register-summary"><p id="phaseResultCount" aria-live="polite">Showing all 19 of 19 phases (0–18)</p><button type="button" id="clearPhaseFilters" hidden>Clear all filters</button></div><div class="phase-pillar-filter" id="phasePillarFilter" aria-live="polite" hidden></div><div class="phase-list" id="phaseList"></div><div id="phaseEmpty" class="no-results" hidden>No matching phases. Try a different search or status.</div>
       </section>
 
       <section id="roadmap" class="panel roadmap-section">
         <div class="section-heading"><div><p class="eyebrow tiny">VERIFIED DEVELOPMENT HISTORY</p><h2>From foundations to v1</h2><p>Original completed foundations and verified delivery milestones, in a shorter, readable list.</p></div><span class="small-tag">SOURCE: VERIFIED MASTER RECORDS</span></div>
         <div class="foundation-header">
-          <div><h3>Foundation phases 0–7</h3><p>Formal status from the existing master Build Plan. A closed foundation is not a complete consumer release.</p></div>
-          <span class="foundation-count" id="foundationSummary">5 complete · 3 in progress</span>
+          <div><h3>M1 — Core Foundation (8 phases: 0–7)</h3><p>Eight original foundation phases, numbered 0 through 7. Formal status from the master Build Plan; foundation closure is not consumer release acceptance.</p></div>
+          <span class="foundation-count" id="foundationSummary">8 phases · 5 complete · 3 in progress</span>
         </div>
         <div class="foundation-list" id="foundationList" aria-label="Original master phases 0 through 7"></div>
         <div class="history-heading">
-          <div><h3>Recent development milestones</h3><p>Newest first · Phase 8.35 is a governance assessment, not a product release.</p></div>
+          <div><h3>Recent sealed engineering checkpoints</h3><p>Newest first · Phase 8.35 is a governance assessment, not a product release.</p></div>
           <span>VERIFIED CHECKPOINTS</span>
         </div>
         <div class="timeline-history" id="roadmapTimeline" aria-label="Latest verified milestones"></div>
@@ -171,7 +172,7 @@
           <summary>Show earlier Phase 8 milestones (8.29–8.33)</summary>
           <div class="timeline-history" id="olderTimeline" aria-label="Earlier verified milestones"></div>
         </details>
-        <div class="roadmap-insights"><div><strong>5 of 9</strong><span>Foundation-phase exits closed (0–8)</span></div><div><strong>0 of 10</strong><span>User-facing / release-phase exits closed (9–18)</span></div><div><strong>0 of 12</strong><span>Full release gates independently verified</span></div></div>
+        <div class="roadmap-insights"><div><strong>5 of 8</strong><span>M1 foundation exits closed (0–7)</span></div><div><strong>0 of 11</strong><span>Remaining phase exits closed (8–18)</span></div><div><strong>0 of 12</strong><span>Full release gates independently verified</span></div></div>
         <details class="history-expander regression-details" id="regressionDetails">
           <summary>Verified regression & Git history</summary>
           <p class="history-context">Passing suite counts and commit links; these do not indicate consumer-release readiness.</p>
@@ -189,7 +190,7 @@
   </div>
   <dialog id="detailDialog" class="detail-dialog"><form method="dialog"><button class="close-dialog" aria-label="Close detail">✕</button></form><div id="detailDialogBody"></div></dialog>
   <dialog id="methodDialog" class="detail-dialog methodology-dialog"><form method="dialog"><button class="close-dialog" aria-label="Close methodology">✕</button></form><p class="eyebrow tiny">HOW WE MEASURE PROGRESS</p><h2>Transparent by design.</h2><div id="methodBody"></div></dialog>
-  <script src="data/snapshot.js?v=personal-roadmap-20261127"></script>
-  <script src="app.js?v=personal-roadmap-20261127"></script>
+  <script src="data/snapshot.js?v=personal-roadmap-clarity-20261127"></script>
+  <script src="app.js?v=personal-roadmap-clarity-20261127"></script>
 </body>
 </html>
