@@ -10,7 +10,7 @@
   <meta property="og:title" content="Nayeon v1 | Progress & Readiness" />
   <meta property="og:description" content="A transparent, read-only development dashboard built from verified architecture and release evidence." />
   <title>Nayeon v1 — Development Dashboard</title>
-  <link rel="stylesheet" href="styles.css?v=phase102-release-20261104" />
+  <link rel="stylesheet" href="styles.css?v=personal-roadmap-20261127" />
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"></div>
@@ -52,8 +52,8 @@
           </div>
         </article>
         <article class="panel progress-spotlight maturity-spotlight" aria-labelledby="maturityOverallTitle">
-          <div class="progress-ring maturity-ring" id="maturityRing" role="progressbar" aria-label="Provisional capability maturity assessment" aria-valuemin="0" aria-valuemax="100" aria-valuenow="22.1">
-            <div class="progress-ring-content"><strong id="maturityRingPct">22.1%</strong><span>PROVISIONAL</span></div>
+          <div class="progress-ring maturity-ring" id="maturityRing" role="progressbar" aria-label="Provisional capability maturity assessment" aria-valuemin="0" aria-valuemax="100" aria-valuenow="23.8">
+            <div class="progress-ring-content"><strong id="maturityRingPct">23.8%</strong><span>PROVISIONAL</span></div>
           </div>
           <div class="progress-spotlight-info">
             <p class="eyebrow tiny">OVERALL CAPABILITY MATURITY · PROVISIONAL</p>
@@ -84,14 +84,14 @@
           <div class="panel-head"><span class="head-icon purple" data-icon="target"></span><div><h2>Capability evidence</h2><p>Workbook audit classifications</p></div></div>
           <div class="cap-kpi-inner">
             <div class="donut-wrap"><div class="donut evidence-donut" id="evidenceDonut"><div class="donut-center"><strong>16</strong><span>reviewed<br/>capabilities</span></div></div></div>
-            <div class="legend vertical"><div><span class="swatch aqua"></span><span>Scoped foundations</span><strong id="boundedCount">8</strong></div><div><span class="swatch amber"></span><span>Not yet started</span><strong id="notStartedCount">7</strong></div><div><span class="swatch magenta"></span><span>Optional future</span><strong id="futureCount">1</strong></div></div>
+            <div class="legend vertical"><div><span class="swatch aqua"></span><span>Scoped foundations</span><strong id="boundedCount">9</strong></div><div><span class="swatch amber"></span><span>Not yet started</span><strong id="notStartedCount">6</strong></div><div><span class="swatch magenta"></span><span>Optional future</span><strong id="futureCount">1</strong></div></div>
           </div><p class="panel-foot muted">Classification only · no invented readiness %</p>
         </article>
         <article class="panel kpi phases-kpi">
           <div class="panel-head"><span class="head-icon sky" data-icon="layers"></span><div><h2>Architecture phases</h2><p>Audited v1 phase closure</p></div></div>
           <div class="kpi-value"><span id="phaseFraction">5 / 19</span><strong id="architecturePct">26.3%</strong></div>
           <div class="progress-track big"><div id="archProgress" class="progress-fill" style="width:26.3%"></div></div>
-          <div class="micro-stats"><span><b id="phaseComplete">5</b> complete</span><span><b id="phaseActive">6</b> active</span><span><b id="phasePlanned">8</b> planned</span></div>
+          <div class="micro-stats"><span><b id="phaseComplete">5</b> complete</span><span><b id="phaseActive">7</b> active</span><span><b id="phasePlanned">7</b> planned</span></div>
           <p class="panel-foot">Closure of major architecture phases, not total product readiness.</p>
         </article>
         <article class="panel kpi gates-kpi">
@@ -103,10 +103,22 @@
         </article>
         <article class="panel kpi milestone-kpi">
           <div class="panel-head"><span class="head-icon blue" data-icon="flag"></span><div><h2>Latest sealed product milestone</h2><p>Latest verified engineering product release</p></div></div>
-          <div class="milestone-number" id="milestoneValue">Phase 10.2</div>
+          <div class="milestone-number" id="milestoneValue">Phase 10.3</div>
           <p class="milestone-description" id="milestoneDescription">Offline perception contracts · no live capture</p>
-          <div class="milestone-footer"><span class="verified">✓ VERIFIED CLOSE</span><span id="milestoneDate">2 NOV 2026</span></div>
+          <div class="milestone-footer"><span class="verified">✓ VERIFIED CLOSE</span><span id="milestoneDate">5 NOV 2026</span></div>
         </article>
+      </section>
+
+      <section id="delivery" class="panel gates-section" aria-label="Proposed Personal v1 delivery roadmap">
+        <div class="section-heading"><div><p class="eyebrow tiny">PERSONAL V1 · PROPOSED OPERATING MODEL V3.0</p><h2>Product delivery roadmap</h2><p>Six delivery groups retain all 19 original phases and 12 release gates. OM v2.1 remains binding until the successor is reviewed and adopted.</p></div><span class="small-tag">PROPOSAL ONLY</span></div>
+        <div class="gates-grid"><div class="gate"><div class="gate-no">M1</div><div><strong>Core Foundation · Phases 0–7</strong><span>IN PROGRESS</span><p class="muted">5 foundation phases formally closed; remaining AI service, agent runtime and policy integration pending.</p></div></div>
+<div class="gate"><div class="gate-no">M2</div><div><strong>Personal Intelligence · Phases 8–9</strong><span>HOLD</span><p class="muted">Personal BYOK redesign pending independent clearance. Memory 9.1 repair verified (100/100 focused and affected tests); integration held.</p></div></div>
+<div class="gate"><div class="gate-no">M3</div><div><strong>Perception &amp; Interaction · Phases 10–12</strong><span>IN PROGRESS</span><p class="muted">Phase 10.3 last sealed; vision, browser and voice integration remain outstanding.</p></div></div>
+<div class="gate"><div class="gate-no">M4</div><div><strong>Personal Assistant Capabilities · Phases 13–14</strong><span>NOT STARTED</span><p class="muted">Proactive events and specialist integrations; retain consent and policy boundaries.</p></div></div>
+<div class="gate"><div class="gate-no">M5</div><div><strong>Integrated Desktop Product · Phases 15–17</strong><span>NOT STARTED</span><p class="muted">Progressive UI integration, security audit, signed installation and updates; all 12 acceptance gates retained.</p></div></div>
+<div class="gate"><div class="gate-no">M6</div><div><strong>Agentic Intelligence · Phases 18</strong><span>NOT STARTED</span><p class="muted">Bounded multi-step autonomy and dedicated acceptance; no uncontrolled authority.</p></div></div></div>
+        <div class="roadmap-insights"><div><strong>100 / 100</strong><span>Memory 9.1 candidate focused + affected PASS; integration HOLD</span></div><div><strong>Phase 10.3</strong><span>Latest sealed product; 3,195 / 3,195 full regression</span></div><div><strong>0 of 12</strong><span>Independent release gates verified</span></div></div>
+        <p class="history-context">Commercial and enterprise phases 19–20 remain future work. No security hold or approval requirement has been waived.</p>
       </section>
 
       <section class="two-column" id="capabilities" aria-label="Capability evidence and architecture analysis">
@@ -177,7 +189,7 @@
   </div>
   <dialog id="detailDialog" class="detail-dialog"><form method="dialog"><button class="close-dialog" aria-label="Close detail">✕</button></form><div id="detailDialogBody"></div></dialog>
   <dialog id="methodDialog" class="detail-dialog methodology-dialog"><form method="dialog"><button class="close-dialog" aria-label="Close methodology">✕</button></form><p class="eyebrow tiny">HOW WE MEASURE PROGRESS</p><h2>Transparent by design.</h2><div id="methodBody"></div></dialog>
-  <script src="data/snapshot.js?v=phase102-release-20261104"></script>
-  <script src="app.js?v=phase102-release-20261104"></script>
+  <script src="data/snapshot.js?v=personal-roadmap-20261127"></script>
+  <script src="app.js?v=personal-roadmap-20261127"></script>
 </body>
 </html>

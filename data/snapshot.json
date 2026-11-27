@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-11-05",
-  "snapshotLabel": "Phase 10.3 · offline synthetic provenance and redaction integrity · independently assured engineering release",
-  "sourceDescription": "Original same-ID 16-sheet Nayeon v1 master XLSM updated IN PLACE on 5 Nov 2026 at Google Drive file ID 1n0tDiBQCkPWluX6eakRiRfq57tflRW5L; authenticated raw re-download verified identical SHA-256 704f4ca8a807a41d60ccbf44d7b65cebbc3931d080d291095f943165d99c9853 (200123 bytes). Phase 10.3 offline synthetic provenance/redaction integrity: exactly 14 reviewed source/docs/test paths (6 added, 8 modified), immediate child cacb5c320d26ffa28faf1f15a5e088029ee1453b of sealed Phase 10.2 4aff3459ee127b0a7a124073aac2a9317e467301; annotated tag nayeon-v1-phase-10-3-synthetic-provenance-redaction-01 (object ed68953eaacee301592c6349a590a17be9638be5), exact remote branch/tag readback. Independent source, staged/precommit, final release assurance GO; three mandatory full native Windows regressions each 3,195/3,195 PASS, exit 0, across COMPLETE_UNSTAGED, EXACT_STAGED, EXACT_CHILD. Broader Phase 10 IN PROGRESS, architecture 5/19 complete, consumer gates 0/12; no real screen/camera/microphone capture, OS permission or provider usage.",
+  "snapshotDate": "2026-11-27",
+  "snapshotLabel": "Personal v1 delivery roadmap · OM v3.0 proposal · Phase 9.1 repair verified, integration HOLD",
+  "sourceDescription": "Original same-ID 16-sheet master workbook updated in place on 27 Nov 2026; byte-identical readback verified (202362 bytes). Six proposed delivery groups supplement the original 19-phase roadmap. OM v2.1 remains binding pending reviewed successor. Phase 9.1 local data-only decoder repair: 23/23 focused and 77/77 affected native Windows tests passed, both exits 0. Historical integration HOLD; personal BYOK redesign HOLD, no real-key or provider acceptance. Latest sealed product remains Phase 10.3 (three full 3195/3195 Windows regressions). Formal closure 5/19; release acceptance 0/12.",
   "scoring": {
     "architecture": "Strict completed architecture phases / all v1 phases. No partial credit.",
     "release": "Verified complete end-user acceptance gates / 12.",
@@ -12,8 +12,8 @@
   "architecture": {
     "total": 19,
     "complete": 5,
-    "inProgress": 6,
-    "notStarted": 8
+    "inProgress": 7,
+    "notStarted": 7
   },
   "release": {
     "total": 12,
@@ -98,14 +98,14 @@
       "name": "Secure Secrets & BYOK Onboarding",
       "status": "IN PROGRESS",
       "source": "Build Plan!G13",
-      "summary": "Secure onboarding remains IN PROGRESS; BYOK Increment B fake-only first-run connection UI GitHub-sealed 28 Oct. Real key storage/provider validation and normal-user acceptance NOT VERIFIED."
+      "summary": "Personal BYOK design V2 pending independent review and scope clearance; enterprise remediation preserved for future. Existing fake-only foundations remain, real-key NO-GO, production HOLD."
     },
     {
       "id": 9,
       "name": "Memory",
-      "status": "NOT STARTED",
+      "status": "IN PROGRESS",
       "source": "Build Plan!G14",
-      "summary": "Add useful context retention with explicit local/privacy boundaries."
+      "summary": "Phase 9.1 data-only contracts and decoder privacy repair locally verified: 23/23 focused + 77/77 affected PASS. Historical fixture and source admission HOLD; no persistent memory or release."
     },
     {
       "id": 10,
@@ -280,7 +280,7 @@
       "name": "Secure BYOK",
       "pillar": "security",
       "evidence": "BOUNDED/UNDERWAY",
-      "detail": "Fake-only first-run connection ownership/composition passed all three 2,992-test Windows regressions and was published to GitHub 26 Oct 2026. No real-key entry, secure storage end-user flow or provider validation accepted.",
+      "detail": "Sealed fake-only foundations; personal BYOK redesign V2 on HOLD pending independent review. Enterprise work preserved; no real-key or provider acceptance.",
       "source": "Capability Review!D11",
       "relatedPhases": "8"
     },
@@ -288,8 +288,8 @@
       "id": "memory",
       "name": "Memory",
       "pillar": "intelligence",
-      "evidence": "NOT STARTED",
-      "detail": "Persistent personal memory has not completed its planned implementation phase.",
+      "evidence": "BOUNDED/UNDERWAY",
+      "detail": "Phase 9.1 data-only memory contracts and decoder privacy repair locally tested (100/100 focused and affected). Not runtime-wired; historical integration and persistent storage unaccepted.",
       "source": "Capability Review!D12",
       "relatedPhases": "9"
     },
@@ -572,7 +572,7 @@
   "disclosure": "Publicly approved summary of project status only. Original workbook, internal tests, credential information and protected engineering evidence are excluded.",
   "capabilityMaturity": {
     "modelVersion": "1.0-provisional",
-    "assessmentDate": "2026-11-02",
+    "assessmentDate": "2026-11-27",
     "classification": "Analyst-scored engineering capability maturity, NOT independent end-user release acceptance",
     "inclusion": "15 required BYOK v1 capabilities (one optional future commercial backend excluded)",
     "weighting": "Each of the five named pillars contributes exactly 20%; within a pillar included capabilities contribute equally; each rating has a maximum of 4.",
@@ -650,11 +650,11 @@
         "reviewStatus": "Provisional analyst assessment"
       },
       "memory": {
-        "level": 0,
-        "evidence": "No qualifying persistent personal memory workflow is evidenced.",
-        "limitation": "Phase 9 not started.",
-        "workbookReferences": "Capability Review!D12; Build Plan!G14",
-        "reviewStatus": "Provisional analyst assessment"
+        "level": 1,
+        "evidence": "Data-only memory contracts and decoder privacy repair reviewed by a separate static source reviewer; native Windows focused/affected 100/100 PASS.",
+        "limitation": "Unsealed candidate; historical fixture and source admission HOLD. No persistent memory, consent lifecycle or user acceptance.",
+        "workbookReferences": "Capability Review!D12:E12; Build Plan!G14; Implementation Progress!A171:H171",
+        "reviewStatus": "Provisional analyst classification; not independent release acceptance"
       },
       "voice": {
         "level": 0,
@@ -736,10 +736,10 @@
         "pillarId": "intelligence",
         "pillarName": "Intelligence & Memory",
         "weightPercent": 20,
-        "earned": 1,
+        "earned": 2,
         "maximum": 12,
         "capabilities": 3,
-        "percent": 8.333333333333334
+        "percent": 16.666666666666668
       },
       {
         "pillarId": "interaction",
@@ -760,25 +760,120 @@
         "percent": 0
       }
     ],
-    "computedPercent": 22.1,
+    "computedPercent": 23.8,
     "warnings": [
       "Provisional, analyst-defined measurement; the rubric and judgments are inspectable but have not been signed off as formal independent product assurance.",
       "A level 2 rating describes bounded evidence, not 50% of a capability's total engineering effort or user-facing features.",
       "The 0/12 release-gates count is a separate strict measure. No capability has a level 3 or 4 rating in this snapshot.",
       "Desktop UI has a bounded Phases 8.30–8.34 bounded offline-workspace exception despite formal Phase 15 NOT STARTED; that phase's release exit remains open.",
-      "Phase 10.1–10.3 reviewed offline synthetic perception, privacy and provenance/redaction foundations retain vision maturity level 1 only; no real capture, production redaction or normal-user vision journey accepted."
+      "Phase 10.1–10.3 reviewed offline synthetic perception, privacy and provenance/redaction foundations retain vision maturity level 1 only; no real capture, production redaction or normal-user vision journey accepted.",
+      "Phase 9.1 earns provisional level 1 for tested isolated data-only contracts, not integration, durable memory or release acceptance."
     ],
-    "evidenceSource": "Provisional analyst maturity rubric originally assessed 2 Nov 2026, not re-scored by Phase 10.3. Original same-ID 16-sheet master XLSM updated 5 Nov 2026 and raw SHA-256 704f4ca8a807a41d60ccbf44d7b65cebbc3931d080d291095f943165d99c9853 verified, GitHub Phase 10.3 engineering seal cacb5c320d26ffa28faf1f15a5e088029ee1453b. End-user acceptance remains 0/12.",
+    "evidenceSource": "Provisional maturity rubric updated only for Phase 9.1 isolated reviewed/tested memory contract evidence on 27 Nov 2026. Last sealed product Phase 10.3 remains unchanged; 0/12 release gates.",
     "latestEngineeringCommit": "cacb5c320d26ffa28faf1f15a5e088029ee1453b"
   },
   "governance": {
     "latestAssessment": "Phase 8.35",
     "status": "CLOSED — GOVERNANCE ONLY",
     "date": "2026-10-19",
-    "summary": "Phase 8.35 governance-only assessment remains CLOSED, unchanged. Phase 10.3 synthetic provenance/redaction engineering milestone sealed and nonforce-published 5 Nov 2026, exact 14-path source, three native Windows full 3,195/3,195 regressions PASS, independent final assurance GO, remote tag/branch verified. Original master 16-sheet XLSM updated IN PLACE with exact SHA-256 704f4ca8a807a41d60ccbf44d7b65cebbc3931d080d291095f943165d99c9853. Phase 10 IN PROGRESS; Phase 9 isolated; BYOK C1 and PRC production holds remain; architecture 5/19, consumer gates 0/12.",
+    "summary": "Phase 8.35 historical governance assessment remains closed. Personal v1 OM v3.0 delivery grouping proposed 27 Nov 2026; v2.1 remains binding pending reviewed successor. BYOK and Phase 9 integration HOLD; latest sealed product Phase 10.3 unchanged. No release acceptance.",
     "lastProductMilestone": "Phase 10.3",
-    "originalWorkbook": "Original 16-sheet macro-format XLSM updated IN PLACE 5 Nov 2026 in Google Drive under unchanged file ID 1n0tDiBQCkPWluX6eakRiRfq57tflRW5L; raw re-download SHA-256 704f4ca8a807a41d60ccbf44d7b65cebbc3931d080d291095f943165d99c9853 equals locally verified prepared bytes, 200123 bytes, 23 original ZIP package parts. Existing file contained no vbaProject.bin; none removed. Only seven intentional worksheet parts changed.",
-    "batching": "HOLD — PRC production not released; advance product phases only per original roadmap and security prerequisites",
+    "originalWorkbook": "Original same-ID 16-sheet macro-enabled workbook updated in place 27 Nov 2026; exact authenticated readback matches prepared bytes (202362 bytes). No VBA project present in the source or updated file. All 47 original formulas retained.",
+    "batching": "HOLD — existing independent and security gates remain binding; no production PRC release.",
     "reportPath": "docs/phase-8-35-workflow-assessment.md"
+  },
+  "deliveryPlan": {
+    "model": "OM v3.0",
+    "status": "PROPOSED — NOT ADOPTED",
+    "bindingModel": "OM v2.1",
+    "groups": [
+      {
+        "id": "M1",
+        "name": "Core Foundation",
+        "phases": "0–7",
+        "phaseIds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "status": "IN PROGRESS",
+        "detail": "5 foundation phases formally closed; remaining AI service, agent runtime and policy integration pending."
+      },
+      {
+        "id": "M2",
+        "name": "Personal Intelligence",
+        "phases": "8–9",
+        "phaseIds": [
+          8,
+          9
+        ],
+        "status": "HOLD",
+        "detail": "Personal BYOK redesign pending independent clearance. Memory 9.1 repair verified (100/100 focused and affected tests); integration held."
+      },
+      {
+        "id": "M3",
+        "name": "Perception & Interaction",
+        "phases": "10–12",
+        "phaseIds": [
+          10,
+          11,
+          12
+        ],
+        "status": "IN PROGRESS",
+        "detail": "Phase 10.3 last sealed; vision, browser and voice integration remain outstanding."
+      },
+      {
+        "id": "M4",
+        "name": "Personal Assistant Capabilities",
+        "phases": "13–14",
+        "phaseIds": [
+          13,
+          14
+        ],
+        "status": "NOT STARTED",
+        "detail": "Proactive events and specialist integrations; retain consent and policy boundaries."
+      },
+      {
+        "id": "M5",
+        "name": "Integrated Desktop Product",
+        "phases": "15–17",
+        "phaseIds": [
+          15,
+          16,
+          17
+        ],
+        "status": "NOT STARTED",
+        "detail": "Progressive UI integration, security audit, signed installation and updates; all 12 acceptance gates retained."
+      },
+      {
+        "id": "M6",
+        "name": "Agentic Intelligence",
+        "phases": "18",
+        "phaseIds": [
+          18
+        ],
+        "status": "NOT STARTED",
+        "detail": "Bounded multi-step autonomy and dedicated acceptance; no uncontrolled authority."
+      }
+    ],
+    "future": "Phases 19–20 commercial and enterprise deferred; enterprise BYOK work preserved and open.",
+    "latestCandidate": {
+      "name": "Phase 9.1",
+      "status": "REPAIR VERIFIED / INTEGRATION HOLD",
+      "focused": {
+        "passed": 23,
+        "total": 23
+      },
+      "affected": {
+        "passed": 77,
+        "total": 77
+      }
+    },
+    "lastSealedProduct": "Phase 10.3"
   }
 }
