@@ -1,6 +1,6 @@
 # Nayeon v1 — Public capability maturity assessment
 
-**Snapshot:** 27 November 2026 (Phase 9.1 isolated contract repair; integration HOLD; Phase 10.3 last sealed product) · **Model:** 1.0-provisional · **Status:** Analyst-assessed, not a signed release acceptance result.
+**Snapshot:** 28 November 2026 (Phase 9.1–9.4 offline components; integration HOLD; Phase 10.3 last sealed product) · **Model:** 1.0-provisional · **Status:** Analyst-assessed, not a signed release acceptance result.
 
 ## Boundary and formula
 
@@ -30,7 +30,7 @@ Scores are verified against master Build Plan, Capability Review, Phase Evidence
 | security | Security & compliance | 1 | Independent security reviews and scoped trust controls are documented. | Full release assurance or certification is not complete. | Capability Review!E9; Phase Evidence!F22; Phase 8.31 review |
 | security | Computer control | 2 | Phase 6 closed after bounded real Windows computer-control testing. | General GUI automation and normal-user integration are not accepted. | Capability Review!E10; Phase Evidence!D12 |
 | security | Secure BYOK | 1 | Sealed, independently reviewed fake-only Tk credential and recovery test foundation. | No live consumer credential handling or provider validation is accepted. | Capability Review!E11; Release Gates!D8:D9; Implementation Progress!A156:H156 |
-| intelligence | Memory | 1 | Data-only contracts and decoder privacy repair: 100/100 focused/affected native tests passed; separate static source review. | Unsealed, integration HOLD; no persistent memory or release acceptance. | Capability Review!D12:E12; Build Plan!G14; Implementation Progress!A171:H171 |
+| intelligence | Memory | 1 | Offline contracts (23), storage snapshot (11), lifecycle (11), retrieval (15): 60/60 combined native Windows tests passed; earlier 9.1 repair 100/100 focused/affected separately. | Unadmitted offline source; no persistent Windows storage, trusted consent, live integration or release acceptance. Level remains 1. | Capability Review!D12:E12; Phase Evidence!F15; Build Plan!G14; Implementation Progress!A171:H175 |
 | interaction | Voice | 0 | No working end-to-end voice workflow is evidenced. | Phase 12 not started. | Capability Review!D13; Build Plan!G17 |
 | intelligence | Assistant identity & configuration | 1 | Typed identity/preferences contracts and bounded offline presentation settings are tested. | No accepted first-run identity and permissions onboarding. | Capability Review!E14; Phase Evidence!D13; Release Gates!C7 |
 | interaction | Vision | 1 | Independently reviewed, exact-source verified Phase 10.1 offline observation request/candidate contracts; all three 3,108-test native Windows regressions passed. | No real screen/camera capture, trusted visual-state inspection, privacy redaction attestation or live OS permission service; the new Phase 10.2 permission ledger is synthetic/offline only. Major Phase 10 remains IN PROGRESS. | Capability Review!D15:E15; Phase Evidence!C16:F16; Implementation Progress!A168:H168 |

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "snapshotDate": "2026-11-27",
-  "snapshotLabel": "Personal v1 delivery roadmap · OM v3.0 proposal · Phase 9.1 repair verified, integration HOLD",
-  "sourceDescription": "Original same-ID 16-sheet master workbook updated in place on 27 Nov 2026; byte-identical readback verified (202362 bytes). Six proposed delivery groups supplement the original 19-phase roadmap. OM v2.1 remains binding pending reviewed successor. Phase 9.1 local data-only decoder repair: 23/23 focused and 77/77 affected native Windows tests passed, both exits 0. Historical integration HOLD; personal BYOK redesign HOLD, no real-key or provider acceptance. Latest sealed product remains Phase 10.3 (three full 3195/3195 Windows regressions). Formal closure 5/19; release acceptance 0/12.",
+  "snapshotDate": "2026-11-28",
+  "snapshotLabel": "Personal v1 · OM v3.0 proposal · Phase 9.1–9.4 offline verified; integration HOLD",
+  "sourceDescription": "Original same-ID 16-sheet master workbook updated in place on 28 Nov 2026; byte-identical readback verified (203581 bytes). Six proposed delivery groups supplement the original 19 phases; OM v2.1 remains binding. Four offline Memory components verified: 9.1 contracts (23), 9.2 storage snapshot (11), 9.3 lifecycle (11), 9.4 retrieval (15); combined 60/60 native Windows tests PASS. Earlier 9.1 repair 23 focused + 77 affected PASS separately. 9.5 offline composition next; persistent Windows storage, trusted consent, source admission and live integration HOLD. Personal BYOK redesign HOLD; no real-key or provider acceptance. Phase 10.3 remains the latest sealed product (three full 3,195/3,195 Windows regressions). Formal closure 5/19; release acceptance 0/12.",
   "scoring": {
     "architecture": "Strict completed architecture phases / all v1 phases. No partial credit.",
     "release": "Verified complete end-user acceptance gates / 12.",
@@ -105,7 +105,7 @@
       "name": "Memory",
       "status": "IN PROGRESS",
       "source": "Build Plan!G14",
-      "summary": "Phase 9.1 data-only contracts and decoder privacy repair locally verified: 23/23 focused + 77/77 affected PASS. Historical fixture and source admission HOLD; no persistent memory or release."
+      "summary": "Four offline Memory components verified: 9.1 contracts (23), 9.2 storage snapshot (11), 9.3 lifecycle (11), 9.4 retrieval (15); combined 60/60 native Windows tests PASS. Earlier 9.1 repair 23 focused + 77 affected PASS separately. 9.5 offline composition next; persistent Windows storage, trusted consent, source admission and live integration HOLD."
     },
     {
       "id": 10,
@@ -289,7 +289,7 @@
       "name": "Memory",
       "pillar": "intelligence",
       "evidence": "BOUNDED/UNDERWAY",
-      "detail": "Phase 9.1 data-only memory contracts and decoder privacy repair locally tested (100/100 focused and affected). Not runtime-wired; historical integration and persistent storage unaccepted.",
+      "detail": "Four offline Memory components verified: 9.1 contracts (23), 9.2 storage snapshot (11), 9.3 lifecycle (11), 9.4 retrieval (15); combined 60/60 native Windows tests PASS. Earlier 9.1 repair 23 focused + 77 affected PASS separately. 9.5 offline composition next; persistent Windows storage, trusted consent, source admission and live integration HOLD.",
       "source": "Capability Review!D12",
       "relatedPhases": "9"
     },
@@ -572,7 +572,7 @@
   "disclosure": "Publicly approved summary of project status only. Original workbook, internal tests, credential information and protected engineering evidence are excluded.",
   "capabilityMaturity": {
     "modelVersion": "1.0-provisional",
-    "assessmentDate": "2026-11-27",
+    "assessmentDate": "2026-11-28",
     "classification": "Analyst-scored engineering capability maturity, NOT independent end-user release acceptance",
     "inclusion": "15 required BYOK v1 capabilities (one optional future commercial backend excluded)",
     "weighting": "Each of the five named pillars contributes exactly 20%; within a pillar included capabilities contribute equally; each rating has a maximum of 4.",
@@ -651,9 +651,9 @@
       },
       "memory": {
         "level": 1,
-        "evidence": "Data-only memory contracts and decoder privacy repair reviewed by a separate static source reviewer; native Windows focused/affected 100/100 PASS.",
-        "limitation": "Unsealed candidate; historical fixture and source admission HOLD. No persistent memory, consent lifecycle or user acceptance.",
-        "workbookReferences": "Capability Review!D12:E12; Build Plan!G14; Implementation Progress!A171:H171",
+        "evidence": "Four offline Memory components verified: 9.1 contracts (23), 9.2 storage snapshot (11), 9.3 lifecycle (11), 9.4 retrieval (15); combined 60/60 native Windows tests PASS. Earlier 9.1 repair 23 focused + 77 affected PASS separately. 9.5 offline composition next; persistent Windows storage, trusted consent, source admission and live integration HOLD.",
+        "limitation": "Unadmitted, isolated source. No persistent Windows memory, trusted consent, live integration or release acceptance.",
+        "workbookReferences": "Capability Review!D12:E12; Phase Evidence!F15; Build Plan!G14; Implementation Progress!A171:H175",
         "reviewStatus": "Provisional analyst classification; not independent release acceptance"
       },
       "voice": {
@@ -767,9 +767,9 @@
       "The 0/12 release-gates count is a separate strict measure. No capability has a level 3 or 4 rating in this snapshot.",
       "Desktop UI has a bounded Phases 8.30–8.34 bounded offline-workspace exception despite formal Phase 15 NOT STARTED; that phase's release exit remains open.",
       "Phase 10.1–10.3 reviewed offline synthetic perception, privacy and provenance/redaction foundations retain vision maturity level 1 only; no real capture, production redaction or normal-user vision journey accepted.",
-      "Phase 9.1 earns provisional level 1 for tested isolated data-only contracts, not integration, durable memory or release acceptance."
+      "Memory remains provisional level 1: tested offline contracts, storage snapshot, lifecycle and retrieval do not establish integrated or durable memory or release acceptance."
     ],
-    "evidenceSource": "Provisional maturity rubric updated only for Phase 9.1 isolated reviewed/tested memory contract evidence on 27 Nov 2026. Last sealed product Phase 10.3 remains unchanged; 0/12 release gates.",
+    "evidenceSource": "Provisional maturity rubric refreshed 28 Nov 2026 with four tested offline Memory components. No maturity score increase or new seal; last sealed product Phase 10.3, 0/12 gates.",
     "latestEngineeringCommit": "cacb5c320d26ffa28faf1f15a5e088029ee1453b"
   },
   "governance": {
@@ -778,7 +778,7 @@
     "date": "2026-10-19",
     "summary": "Phase 8.35 historical governance assessment remains closed. Personal v1 OM v3.0 delivery grouping proposed 27 Nov 2026; v2.1 remains binding pending reviewed successor. BYOK and Phase 9 integration HOLD; latest sealed product Phase 10.3 unchanged. No release acceptance.",
     "lastProductMilestone": "Phase 10.3",
-    "originalWorkbook": "Original same-ID 16-sheet macro-enabled workbook updated in place 27 Nov 2026; exact authenticated readback matches prepared bytes (202362 bytes). No VBA project present in the source or updated file. All 47 original formulas retained.",
+    "originalWorkbook": "Original same-ID 16-sheet macro-enabled workbook updated in place 28 Nov 2026; authenticated byte-identical readback (203581 bytes). No VBA project present in source or updated file; 47 original formulas retained.",
     "batching": "HOLD — existing independent and security gates remain binding; no production PRC release.",
     "reportPath": "docs/phase-8-35-workflow-assessment.md"
   },
@@ -813,7 +813,7 @@
           9
         ],
         "status": "HOLD",
-        "detail": "Personal BYOK redesign pending independent clearance. Memory 9.1 repair verified (100/100 focused and affected tests); integration held."
+        "detail": "Personal BYOK redesign HOLD. Memory 9.1–9.4 offline verified (60/60 combined); 9.5 offline composition next. Live integration, trusted consent and persistent storage HOLD."
       },
       {
         "id": "M3",
@@ -863,16 +863,57 @@
     ],
     "future": "Phases 19–20 commercial and enterprise deferred; enterprise BYOK work preserved and open.",
     "latestCandidate": {
-      "name": "Phase 9.1",
-      "status": "REPAIR VERIFIED / INTEGRATION HOLD",
-      "focused": {
-        "passed": 23,
-        "total": 23
+      "name": "Phase 9.1–9.4",
+      "status": "OFFLINE VERIFIED / INTEGRATION HOLD",
+      "combined": {
+        "passed": 60,
+        "total": 60
       },
-      "affected": {
-        "passed": 77,
-        "total": 77
-      }
+      "earlierRepair": {
+        "focused": {
+          "passed": 23,
+          "total": 23
+        },
+        "affected": {
+          "passed": 77,
+          "total": 77
+        }
+      },
+      "increments": [
+        {
+          "id": "9.1",
+          "name": "Memory contracts",
+          "status": "OFFLINE VERIFIED",
+          "passed": 23,
+          "total": 23
+        },
+        {
+          "id": "9.2",
+          "name": "Storage snapshot",
+          "status": "OFFLINE VERIFIED",
+          "passed": 11,
+          "total": 11
+        },
+        {
+          "id": "9.3",
+          "name": "Lifecycle projections",
+          "status": "OFFLINE VERIFIED",
+          "passed": 11,
+          "total": 11
+        },
+        {
+          "id": "9.4",
+          "name": "Retrieval engine",
+          "status": "OFFLINE VERIFIED",
+          "passed": 15,
+          "total": 15
+        },
+        {
+          "id": "9.5",
+          "name": "Offline composition",
+          "status": "NEXT"
+        }
+      ]
     },
     "lastSealedProduct": "Phase 10.3"
   }
